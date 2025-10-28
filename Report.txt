@@ -1,0 +1,66 @@
+Solution of Task 1:
+
+Here in Simple-Java-Calculator project there is some Code Smells arrises:
+1. In the File named simplejavacalculator have a class named Calculator which is very large in size,
+ And it becomes a very well known code smell called Large class under the Bloaters.
+ Classes often become bloated over time as more features are added, making them hard to manage and understand.
+ Any class having more than 3 or more methods is not suitable for a good code, it looks more complex and very hard to
+ manage.
+It Handles multiple unrelated responsibilities.
+
+2. In the same file mentioned in the first code smell there is used a method named calculateBiImpl(),
+  This method has a lot of work to be done and exceeded ten lines of code having many conditional lines.
+  This type of code smell is called the long method code smell. A method exceeds ten lines, signaling it may be doing
+  too much and becoming hard to manage.
+  Methods that have grown excessively large and complex, making them difficult to understand, maintain, or work with.
+  Too many responsibilities in one method → hard to test/extend.
+
+3. Again in the same file mentioned before there is a method calculateMono, and it has a common type of code smell named
+ Object Orientation Abusers. Repeated switch or if-else on type field causes Switch statements Code Smell under the
+ Object Orientation Abusers. This type of Code Smell makes the code very unstructured with more and more conditional
+ statements in a single method or class.
+
+
+
+Solution of Task 2:
+
+Here in the Calculator Class we can use the KISS Principle:
+1. Here in the Calculator Class we can use the KISS Principle:
+ The KISS Principle states that designing systems, code, or solutions that are as simple as possible,
+ without unnecessary complexity.
+
+2. In the Class named UI here we can use the Prototype Design pattern to duplicate the design.
+ The Prototype is a creational design pattern that allows us to create copies of existing objects without depending on
+  their concrete classes. Instead of creating objects from scratch, we can clone pre-built prototypes.
+
+3. We can use the SOLID principle in all the classes to make them easy to use, easy to read and easy to work with it.
+
+Single Responsibility Principle (SRP) :
+This principle states that a class should have only one responsibility. Furthermore, it should have only one reason to change.
+
+Open-closed principle:
+The Open-Closed Principle requires that classes should be open for extension and closed to modification.
+Modification means changing the code of an existing class, and extension means adding new functionality  without
+touching the existing code for the class.
+
+Liskov substitution principle
+The Liskov Substitution Principle states that subclasses should be substitutable for their base classes.
+
+Interface segregation
+The principle states that many client-specific interfaces are better than one general-purpose interface.
+Clients should not be forced to implement a function they do not need.
+
+Dependency inversion
+The Dependency Inversion principle states that our classes should depend upon interfaces or abstract classes
+instead of concrete classes and functions.
+
+
+
+Solution of Task 3:
+
+
+
+
+
+
+
